@@ -18,7 +18,7 @@ export const translations = {
     // About
     'about.title': 'Sobre mí',
     'about.paragraph1': 'Soy un estudiante de desarrollo y gestión de software en la Universidad Tecnológica de Panamá. Me caracterizo por aprender rápido, resolver problemas de forma eficiente y trabajar con buenas prácticas en cada proyecto.',
-    'about.paragraph2': 'Poseo habilidades en el desarrollo de aplicaciones web, tanto en frontend como en backend. Destaco en entornos colaborativos y siempre estoy ansioso por aprender y mejorar mis habilidades.',
+    'about.paragraph2': 'Poseo habilidades en el desarrollo de aplicaciones web, tanto en frontend como en backend. Destaco en entornos colaborativos y siempre estoy dispuesto a aprender y mejorar mis habilidades.',
     
     // About Highlights
     'about.highlight.cleanCode.title': 'Código Limpio',
@@ -32,6 +32,16 @@ export const translations = {
 
     // Experience
     "experience.title": "Experiencia",
+
+    "experience.foundever.title": "Atención al cliente",
+    "experience.foundever.business": "Foundever",
+    "experience.foundever.time": "Sep 2026 - Actualidad",
+    "experience.foundever.role": "Representante bilingüe de atención al cliente",
+    "experience.foundever.description": "Atiendo por teléfono a clientes en español e inglés y resuelvo dudas sobre sus seguros. Explico los términos de las pólizas en lenguaje sencillo y oriento a cada persona sobre los pasos a seguir según su caso.",
+    "experience.foundever.listening": "Escucha activa",
+    "experience.foundever.problemSolving": "Resolución de problemas",
+    "experience.foundever.communication": "Comunicación bilingüe",
+    "experience.foundever.detail": "Atención al detalle",
 
     "experience.webDeveloperDesigner.title": "Desarrollador Web y Diseñador",
     "experience.webDeveloperDesigner.business": "Recreaciones Noa",
@@ -47,12 +57,12 @@ export const translations = {
     "experience.hackaton2025.description": "Participé en la Hackathon 2025 de Copa Airlines, donde manejé la limpieza y preprocesamiento de datos utilizando herramientas de Databricks. También realicé análisis de datos usando servicios de AWS, incluyendo S3, para extraer información relevante de los conjuntos de datos sobre aviación y apoyar la toma de decisiones dentro de mi equipo.",
     "experience.hackaton2025.skills": "Habilidades",
 
-    "experience.delta2025.title": "Práctica Laboral",
-    "experience.delta2025.business": "Petróleos Delta, S.A.",
-    "experience.delta2025.time": "Ene 2025 - Mar 2025",
-    "experience.delta2025.role": "Practicante de Desarrollo de Software",
-    "experience.delta2025.description": "Participé como practicante en el equipo de desarrollo de software, donde diseñé e implementé un módulo de cambio de contraseñas y realicé el rediseño de una aplicación web integrando una API REST. Trabajé con tecnologías como Blazor, ASP.NET Core y SQL Server para modernizar los sistemas internas de la empresa.",
-    "experience.delta2025.skills": "Habilidades",
+    "experience.delta2026.title": "Práctica Laboral",
+    "experience.delta2026.business": "Petróleos Delta, S.A.",
+    "experience.delta2026.time": "Ene 2026 - Mar 2026",
+    "experience.delta2026.role": "Practicante de Desarrollo de Software",
+    "experience.delta2026.description": "Participé como practicante en el equipo de desarrollo de software, donde realicé el rediseño de una aplicación web integrando una API REST. Trabajé con tecnologías como Blazor, ASP.NET Core y SQL Server para modernizar los sistemas internos de la empresa.",
+    "experience.delta2026.skills": "Habilidades",
 
     // Projects
     "projects.title": "Proyectos",
@@ -127,6 +137,16 @@ export const translations = {
 
     // Experience
     "experience.title": "Experience",
+
+    "experience.foundever.title": "Customer Service",
+    "experience.foundever.business": "Foundever",
+    "experience.foundever.time": "Sep 2026 - Present",
+    "experience.foundever.role": "Bilingual Customer Service Representative",
+    "experience.foundever.description": "I answer customers’ insurance questions over the phone in English and Spanish. I explain policy terms in plain language and help each caller understand what to do next.",
+    "experience.foundever.listening": "Active listening",
+    "experience.foundever.problemSolving": "Problem-solving",
+    "experience.foundever.communication": "Bilingual communication",
+    "experience.foundever.detail": "Attention to detail",
       
     "experience.webDeveloperDesigner.title": "Web Developer & Designer",
     "experience.webDeveloperDesigner.business": "Recreaciones Noa",
@@ -142,12 +162,12 @@ export const translations = {
     "experience.hackaton2025.description": "Participated in the Copa Airlines Hackathon 2025, where I handled data cleaning and preprocessing using Databricks tools. I also performed data analysis using AWS services including S3 to extract meaningful insights from aviation datasets and support data-driven decision-making in my team.",
     "experience.hackaton2025.skills": "Skills",
 
-    "experience.delta2025.title": "Software Development Internship",
-    "experience.delta2025.business": "Petróleos Delta, S.A.",
-    "experience.delta2025.time": "Jan 2025 - Mar 2025",
-    "experience.delta2025.role": "Software Development Intern",
-    "experience.delta2025.description": "Worked as a software development intern, where I designed and implemented a password management module and led the redesign of a legacy web application by integrating a REST API. Leveraged modern technologies such as Blazor, ASP.NET Core and SQL Server to modernize internal business solutions.",
-    "experience.delta2025.skills": "Skills",
+    "experience.delta2026.title": "Software Development Internship",
+    "experience.delta2026.business": "Petróleos Delta, S.A.",
+    "experience.delta2026.time": "Jan 2026 - Mar 2026",
+    "experience.delta2026.role": "Software Development Intern",
+    "experience.delta2026.description": "Worked as a software development intern, where I led the redesign of a legacy web application by integrating a REST API. Leveraged modern technologies such as Blazor, ASP.NET Core and SQL Server to modernize internal business solutions.",
+    "experience.delta2026.skills": "Skills",
 
     // Projects
     "projects.title": "Projects",

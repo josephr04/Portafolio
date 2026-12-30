@@ -32,7 +32,7 @@ export function Experience() {
               <span className="inline-block bg-blue-400/20 text-blue-600 dark:text-blue-200 px-4 py-2 rounded-full text-sm font-medium mb-5 border border-blue-500/30 relative z-10 transition-colors duration-300">{t(experience.timekey)}</span>
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-5 relative z-10 transition-colors duration-300">{t(experience.descriptionkey)}</p>
               <div className="flex flex-wrap gap-2 relative z-10">
-                {experience.skills.map((skill) => (
+                {("skillKeys" in experience ? experience.skillKeys.map(t) : experience.skills).map((skill) => (
                   <span key={skill} className="bg-blue-400/15 text-blue-600 dark:text-blue-200 px-4 py-2 rounded-lg text-sm font-medium border border-blue-500/30 transition-all hover:bg-blue-500/30 hover:-translate-y-1 cursor-default">{skill}</span>
                 ))}
               </div>
