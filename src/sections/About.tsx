@@ -1,9 +1,11 @@
+import { useState } from "react";
 import { highlights } from "../data/highlights";
 import { FadeInSection } from '../hooks/useFadeInOnScroll';
 import { useLanguage } from "../contexts/LanguageContext";
 
 export function About() {
   const { t } = useLanguage();
+  const [photoLoaded, setPhotoLoaded] = useState(false);
 
   return(
     <div id="about" className='px-8 md:px-16 lg:px-24 py-20 bg-white dark:bg-[#0a0a0f] text-gray-900 dark:text-white scroll-mt-10 transition-colors duration-300'>
@@ -46,11 +48,24 @@ export function About() {
                 
                 {/* Image container */}
                 <div className="relative">
-                  <img 
-                    src="../profilephoto.png" 
-                    alt="Joseph Rosas" 
-                    className="relative border-4 border-blue-400/30 rounded-full w-64 h-64 md:w-72 md:h-72 object-cover shadow-2xl shadow-blue-500/20 group-hover:scale-105 transition-transform duration-500 ease-out" 
-                  />
+                  <div className="relative overflow-hidden border-4 border-blue-400/30 rounded-full w-64 h-64 md:w-72 md:h-72 shadow-2xl shadow-blue-500/20 group-hover:scale-105 transition-transform duration-500 ease-out">
+                    {!photoLoaded && (
+                      <span
+                        role="img"
+                        aria-label="Joseph Rosas"
+                        className="grid size-full place-items-center bg-linear-to-br from-blue-500 via-blue-700 to-indigo-950 text-8xl font-bold tracking-tight text-white"
+                      >
+                        JR
+                      </span>
+                    )}
+                    <img
+                      src="/profilephoto.png"
+                      alt="Joseph Rosas"
+                      onLoad={() => setPhotoLoaded(true)}
+                      onError={() => setPhotoLoaded(false)}
+                      className={photoLoaded ? "size-full object-cover" : "hidden"}
+                    />
+                  </div>
                   {/* Decorative ring */}
                   <div className="absolute inset-0 border-2 border-blue-400/20 rounded-full scale-110 animate-pulse"></div>
                 </div>
