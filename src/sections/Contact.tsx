@@ -2,6 +2,7 @@ import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { IoIosMail } from "react-icons/io";
 import { FadeInSection } from '../hooks/useFadeInOnScroll';
 import { useLanguage } from "../contexts/LanguageContext";
+import { contactEmail, emailHref } from "../data/contact";
 // import { useState } from "react";
 // import emailjs from '@emailjs/browser';
 
@@ -60,10 +61,10 @@ export function Contact() {
                 <div className="mb-6 group">
                   <p className="text-gray-600 dark:text-gray-400 text-sm mb-2 transition-colors duration-300">{t('contact.info.email')}</p>
                   <a 
-                    href="mailto:josephrosasp@gmail.com"
+                    href={emailHref}
                     className="text-lg flex items-center gap-2 text-gray-900 dark:text-white hover:text-blue-400 transition-colors duration-300"
                   >
-                    josephrosasp@gmail.com
+                    {contactEmail}
                   </a>
                 </div>
 
@@ -74,12 +75,12 @@ export function Contact() {
                   {[
                     { Icon: FaLinkedinIn, href: "https://www.linkedin.com/in/joseph-rosas-595a15371", size: 22, label: "LinkedIn" },
                     { Icon: FaGithub, href: "https://github.com/josephr04", size: 22, label: "GitHub" },
-                    { Icon: IoIosMail, href: "mailto:josephrosasp@gmail.com", size: 26, label: "Email" }
+                    { Icon: IoIosMail, href: emailHref, size: 26, label: t('contact.info.email') }
                   ].map(({ Icon, href, size, label }, index) => (                   
                     <a
                       key={index}
                       href={href}
-                      target="_blank"
+                      target={href === emailHref ? undefined : "_blank"}
                       aria-label={label}
                       rel="noopener noreferrer"
                       className="flex items-center justify-center w-13 h-13 bg-gray-200 dark:bg-gray-800/70 rounded-xl border border-gray-300 dark:border-white/10 hover:border-blue-500 hover:bg-gray-300 dark:hover:bg-gray-800 hover:-translate-y-1 transition-all duration-300 group"

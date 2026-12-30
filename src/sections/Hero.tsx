@@ -4,9 +4,11 @@ import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { IoIosMail } from "react-icons/io";
 import { HiArrowRight } from "react-icons/hi";
 import { useLanguage } from "../contexts/LanguageContext";
+import { contactEmail, emailHref } from "../data/contact";
 
 export function Hero() {
   const [isLoaded, setIsLoaded] = useState(false);
+  const [showEmail, setShowEmail] = useState(false);
   const { t } = useLanguage();
 
   useEffect(() => {
@@ -80,20 +82,26 @@ export function Hero() {
             {[
               { Icon: FaLinkedinIn, href: "https://www.linkedin.com/in/joseph-rosas-595a15371", size: 22, label: "LinkedIn" },
               { Icon: FaGithub, href: "https://github.com/josephr04", size: 22, label: "GitHub" },
-              { Icon: IoIosMail, href: "mailto:joseph.rosas.peralta@gmail.com", size: 26, label: "Email" }
+              { Icon: IoIosMail, href: emailHref, size: 26, label: t('contact.info.email') }
             ].map(({ Icon, href, size, label }, index) => (
               <a 
                 key={index}
                 href={href}
                 aria-label={label}
                 rel="noopener noreferrer" 
-                target="_blank"
+                target={href === emailHref ? undefined : "_blank"}
+                onClick={href === emailHref ? () => setShowEmail(true) : undefined}
                 className='flex items-center justify-center w-13 h-13 p-3 backdrop-blur-lg bg-gray-100/80 dark:bg-gray-800/60 border border-gray-300 dark:border-white/10 rounded-lg hover:bg-blue-400/10 hover:border-blue-400/50 transition-all duration-300 hover:-translate-y-1 group'
               >
                 <Icon className="text-gray-700 dark:text-gray-300 group-hover:text-blue-400 transition-colors" size={size} />
               </a>
             ))}
           </div>
+          {showEmail && (
+            <p role="status" className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+              <span className="select-all cursor-text">{contactEmail}</span>
+            </p>
+          )}
         </div>
 
         {/* Right side - Visual element */}
