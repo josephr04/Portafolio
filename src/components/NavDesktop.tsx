@@ -44,7 +44,7 @@ export function NavDesktop() {
   
   return (
     <div className="flex">
-      <ul className="flex gap-6 items-center">
+      <ul className="flex gap-6 items-center whitespace-nowrap">
         {routes.map((route) => {
           const { href, title, titleKey } = route;
           const isActive = activeSection === title;
