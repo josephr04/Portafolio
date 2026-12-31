@@ -18,7 +18,7 @@ export const translations = {
     // About
     'about.title': 'Sobre mí',
     'about.paragraph1': 'Soy un estudiante de desarrollo y gestión de software en la Universidad Tecnológica de Panamá. Me caracterizo por aprender rápido, resolver problemas de forma eficiente y trabajar con buenas prácticas en cada proyecto.',
-    'about.paragraph2': 'Poseo habilidades en el desarrollo de aplicaciones web, tanto en frontend como en backend. Destaco en entornos colaborativos y siempre estoy dispuesto a aprender y mejorar mis habilidades.',
+    'about.paragraph2': 'Tengo experiencia en el desarrollo de aplicaciones web, tanto en frontend como en backend, aplicando buenas prácticas de desarrollo, pruebas automatizadas e integración y entrega continuas (CI/CD). Disfruto trabajar en equipo y aprender nuevas tecnologías que me permitan construir software de calidad.',
     
     // About Highlights
     'about.highlight.cleanCode.title': 'Código Limpio',
@@ -61,7 +61,7 @@ export const translations = {
     "experience.delta2026.business": "Petróleos Delta, S.A.",
     "experience.delta2026.time": "Ene 2026 - Mar 2026",
     "experience.delta2026.role": "Practicante de Desarrollo de Software",
-    "experience.delta2026.description": "Participé como practicante en el equipo de desarrollo de software, donde realicé el rediseño de una aplicación web integrando una API REST. Trabajé con tecnologías como Blazor, ASP.NET Core y SQL Server para modernizar los sistemas internos de la empresa.",
+    "experience.delta2026.description": "Rediseñé una aplicación web para la gestión de pedidos de productos en estaciones de servicio, modernizando su interfaz y simplificando el proceso de solicitud. Desarrollé una API REST con C# y ASP.NET Core, integrando procedimientos almacenados en SQL Server y utilizando Blazor para el desarrollo del frontend.",
     "experience.delta2026.skills": "Habilidades",
 
     // Projects
@@ -73,8 +73,8 @@ export const translations = {
     "projects.moviesWebLibrary.title": "Movies+ Web Library",
     "projects.moviesWebLibrary.description": "Catálogo de películas que abarca una amplia variedad de títulos proporcionados por la API de The Movie Database (TMDB).",
 
-    "projects.flagMatchingGame.title": "Flag Matching Game",
-    "projects.flagMatchingGame.description": "Un juego web simple y divertido donde los jugadores ponen a prueba su conocimiento de geografía emparejando países con sus banderas.",
+    "projects.panamaApi.title": "Panama API",
+    "projects.panamaApi.description": "API REST de código abierto para consultar la división territorial, los días feriados, los aeropuertos e información general sobre la República de Panamá.",
 
     // Skills
     "skills.title": "Habilidades",
@@ -123,7 +123,7 @@ export const translations = {
     // About
     'about.title': 'About me',
     'about.paragraph1': 'I\'m a Software Development and Management student at the Technological University of Panama. I stand out for learning quickly, solving problems efficiently, and working with best practices in every project.',
-    'about.paragraph2': 'I possess strong skills in web application development, both in frontend and backend. I excel in collaborative environments and am always eager to learn and improve my skills.',
+    'about.paragraph2': 'I have experience building web applications across the frontend and backend. I follow software development best practices, including automated testing and continuous integration and delivery (CI/CD). I enjoy working with others and learning new technologies that help me build high-quality software.',
     
     // About Highlights
     'about.highlight.cleanCode.title': 'Clean Code',
@@ -166,7 +166,7 @@ export const translations = {
     "experience.delta2026.business": "Petróleos Delta, S.A.",
     "experience.delta2026.time": "Jan 2026 - Mar 2026",
     "experience.delta2026.role": "Software Development Intern",
-    "experience.delta2026.description": "Worked as a software development intern, where I led the redesign of a legacy web application by integrating a REST API. Leveraged modern technologies such as Blazor, ASP.NET Core and SQL Server to modernize internal business solutions.",
+    "experience.delta2026.description": "I redesigned a web application for managing product orders at gas stations, modernizing its interface and simplifying the ordering process. I developed a REST API with C# and ASP.NET Core, integrated SQL Server stored procedures, and built the frontend with Blazor.",
     "experience.delta2026.skills": "Skills",
 
     // Projects
@@ -178,8 +178,8 @@ export const translations = {
     "projects.moviesWebLibrary.title": "Movies+ Web Library",
     "projects.moviesWebLibrary.description": "A movie catalog that contains a wide variety of films provided by The Movie Database (TMDB) API.",
 
-    "projects.flagMatchingGame.title": "Flag Matching Game",
-    "projects.flagMatchingGame.description": "A simple and fun web game where players test their geography knowledge by matching countries with their flags.",
+    "projects.panamaApi.title": "Panama API",
+    "projects.panamaApi.description": "An open-source REST API for exploring Panama’s administrative divisions, public holidays, airports, and general information about the Republic of Panama.",
     
     // Skills
     "skills.title": "Skills",

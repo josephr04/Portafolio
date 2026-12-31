@@ -24,15 +24,15 @@ export const projects = [
       demo: "https://moviesplus.vercel.app",
     },
     {
-      titlekey: "projects.flagMatchingGame.title",
-      image: "flagmatchinggame.png",
-      descriptionkey: "projects.flagMatchingGame.description",
+      titlekey: "projects.panamaApi.title",
+      image: "panama-api.webp",
+      descriptionkey: "projects.panamaApi.description",
       tech: [
-        "Typescript",
-        "React",
-        "Tailwind",
+        "C#",
+        ".NET",
+        "PostgreSQL",
       ],
-      repository: "https://github.com/josephr04/flag-matching-game",
-      demo: "https://flag-matching-game.vercel.app",
+      repository: "https://github.com/josephr04/PanamaApi",
+      demo: "https://panama-api.up.railway.app/scalar/v1",
     },
 ] as const;
